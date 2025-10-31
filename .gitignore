@@ -1,6 +1,7 @@
 # Environment variables
 .env
 .env.local
+src/KEY/api.env
 
 # API keys và secrets
 *_key.txt
